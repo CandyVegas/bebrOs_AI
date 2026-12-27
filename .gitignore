@@ -1,0 +1,26 @@
+# сборка
+*.o
+*.elf
+*.img
+/mkfs
+/mkfs_t
+/tdata/
+/progs/*
+!/progs/*.c
+!/progs/*.h
+!/progs/prog.ld
+# бэкапы и мусор
+*.bak*
+*.pre_*
+*.new
+*.tgz
+*.log
+/old/
+# рабочие заготовки
+/edit_helpers.txt
+/fd_head.txt
+/pipe_helpers.txt
+/redir_helpers.txt
+/redir_new.txt
+/w.txt
+/wnew.txt
