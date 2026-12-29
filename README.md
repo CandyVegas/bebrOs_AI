@@ -10,10 +10,10 @@ Educational operating system for 2 platforms:
   - PC Developer
   - Real name: Daniil
   - Region: Russia
-#Social media:
+# Social media:
 - TikTok[@bebros_x86_aarch_arm]
   - Main development blog
-#Road map:
+# Road map:
 - x86 branch
   - [x] Bootloader x86
   - [ ] Kernel Clang x86
@@ -24,15 +24,13 @@ Educational operating system for 2 platforms:
   - [ ] GUI
   - [ ] Installer
 The list may be updated.
-#INTERFACES
-- Warning:
-  - [BC] Bad commit - the commit is part of the development
-  - [FC] Fix commit This commit means fixing something.
-  - [ALL] Another type of commit
-- Build tag:
-  - [SV] Supported version
-  - [LT] The latest version
-#Warnings
-1. Tags and interfaces
-   1.1. There should not be more than one interface or tag
-2. Project
+
+# Tools
+- X86
+  - Clang
+  - Nasm
+  - Make
+  - QEMU
+
+
+
