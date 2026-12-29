@@ -14,7 +14,7 @@ Educational operating system for 2 platforms:
 - TikTok[@bebros_x86_aarch_arm]
   - Main development blog
 # Road map:
-- x86 branch
+- x86 (main branch)
   - [x] Bootloader x86
   - [ ] Kernel Clang x86
   - [ ] Coftware API
@@ -31,6 +31,10 @@ The list may be updated.
   - Nasm
   - Make
   - QEMU
-
-
+- aarch/arm
+  
+# Update
+- x86
+  - CKernel(InDev)
+- aarch/arm
 
